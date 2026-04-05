@@ -1,0 +1,3 @@
+/home/andrez-dev/Spring Semester 2026/MCSCI-272/MultiFile-Refactoring-IDE-main/build/CMakeFiles/MultiFileIDE.dir
+/home/andrez-dev/Spring Semester 2026/MCSCI-272/MultiFile-Refactoring-IDE-main/build/CMakeFiles/edit_cache.dir
+/home/andrez-dev/Spring Semester 2026/MCSCI-272/MultiFile-Refactoring-IDE-main/build/CMakeFiles/rebuild_cache.dir

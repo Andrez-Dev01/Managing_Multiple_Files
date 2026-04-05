@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/MultiFileIDE.dir/link.d CMakeFiles/MultiFileIDE.dir/main.cpp.o CMakeFiles/MultiFileIDE.dir/Page.cpp.o CMakeFiles/MultiFileIDE.dir/Book.cpp.o -o MultiFileIDE
