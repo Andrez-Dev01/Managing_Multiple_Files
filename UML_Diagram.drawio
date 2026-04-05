@@ -1,0 +1,19 @@
+<mxfile host="65bd71144e">
+    <diagram id="UML_Page_Book" name="Page-Book-Main">
+        <mxGraphModel dx="1463" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" background="#000000" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" value="&lt;p style=&quot;margin:6px 0 0 10px;color:#ffffff&quot;&gt;&lt;b&gt;Page&lt;/b&gt;&lt;/p&gt;&lt;hr style=&quot;border:0;border-top:1px solid #ffffff&quot;/&gt;&lt;p style=&quot;margin:0 10px;font-size:11px;color:#ffffff&quot;&gt;&lt;i&gt;attributes&lt;/i&gt;&lt;br/&gt;- pageNumber: int&lt;br/&gt;- content: string&lt;/p&gt;&lt;hr style=&quot;border:0;border-top:1px solid #ffffff&quot;/&gt;&lt;p style=&quot;margin:0 10px;font-size:11px;color:#ffffff&quot;&gt;&lt;i&gt;operations&lt;/i&gt;&lt;br/&gt;+ Page()&lt;br/&gt;+ Page(int, string)&lt;br/&gt;+ setPageNumber(int)&lt;br/&gt;+ getPageNumber(): int&lt;br/&gt;+ setContent(string)&lt;br/&gt;+ getContent(): string&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#000000;strokeColor=#ffffff;fontColor=#ffffff;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="60" y="100" width="260" height="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="&lt;p style=&quot;margin:6px 0 0 10px;color:#ffffff&quot;&gt;&lt;b&gt;Book&lt;/b&gt;&lt;/p&gt;&lt;hr style=&quot;border:0;border-top:1px solid #ffffff&quot;/&gt;&lt;p style=&quot;margin:0 10px;font-size:11px;color:#ffffff&quot;&gt;&lt;i&gt;attributes&lt;/i&gt;&lt;br/&gt;- title: string&lt;br/&gt;- author: string&lt;br/&gt;- currentPage: Page&lt;/p&gt;&lt;hr style=&quot;border:0;border-top:1px solid #ffffff&quot;/&gt;&lt;p style=&quot;margin:0 10px;font-size:11px;color:#ffffff&quot;&gt;&lt;i&gt;operations&lt;/i&gt;&lt;br/&gt;+ Book()&lt;br/&gt;+ Book(string, string)&lt;br/&gt;+ setTitle(string)&lt;br/&gt;+ getTitle(): string&lt;br/&gt;+ setAuthor(string)&lt;br/&gt;+ getAuthor(): string&lt;br/&gt;+ setPageDetails(int, string)&lt;br/&gt;+ getCurrentPageNumber(): int&lt;br/&gt;+ getCurrentPageContent(): string&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;fillColor=#000000;strokeColor=#ffffff;fontColor=#ffffff;fontSize=12;" parent="1" vertex="1">
+                    <mxGeometry x="420" y="80" width="300" height="320" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="currentPage" style="edgeStyle=orthogonalEdgeStyle;html=1;startArrow=diamondThin;startFill=0;endArrow=none;fontSize=11;fontColor=#ffffff;labelBackgroundColor=#000000;strokeColor=#ffffff;fillColor=#000000;" parent="1" source="3" target="2" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -27,11 +27,10 @@ void Book::setPageDetails(int pageNum, const std::string& pageContent) {
     currentPage.setContent(pageContent);
 }
 
-int Book::getCurrentPageNeumber() const {
+int Book::getCurrentPageNumber() const {
     return currentPage.getPageNumber();
 }
 
 std::string Book::getCurrentPageContent() const {
     return currentPage.getContent();
 }
-e
